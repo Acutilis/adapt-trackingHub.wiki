@@ -1,4 +1,5 @@
-Welcome to the adapt-trackingHub wiki!
+Welcome to the adapt-trackingHub wiki.
+
 1. [Concepts](https://github.com/Acutilis/adapt-trackingHub/wiki/1.-Concepts)
 2. [Interaction-with-backends:-Channel-Handlers](https://github.com/Acutilis/adapt-trackingHub/wiki/2.-Interaction-with-backends:-Channel-Handlers)
 3. [User identity: Launch Sequence](https://github.com/Acutilis/adapt-trackingHub/wiki/3.-User-identity:-Launch-Sequence)
