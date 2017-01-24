@@ -25,7 +25,7 @@ One important characteristic that derives from the ability of trackingHub to use
 
 ### Why not only xAPI
 
-Some may wonder why trackingHub + <other extensions>, instead of just one xAPI extension.
+Some may wonder why trackingHub + "other extensions", instead of just one xAPI extension.
 
 While xAPI is extremely important, and there is a real need to be able to do xAPI tracking from Adapt courses, xAPI is not the only solution for tracking. As SCORM is not the only alternative solution (and it is still very important). We have observed that some developers have a need to do tracking, but they do not necessarily need or want to go with one of the two _standard_ options, SCORM or xAPI. Sometimes all that is needed is a simple backend in Node, Ruby, Python, or whatever, just to receive the tracking data and shove it into a database. 
 
